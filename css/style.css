@@ -1,0 +1,109 @@
+body {
+    font-family: 'Comic Sans MS', cursive;
+    background-color: #272B30;
+}
+
+.main-color {
+    background-color: #3A497B;
+}
+
+a {
+    color: #fff;
+}
+
+.main-image img {
+    width: 100%;
+    object-fit: cover;
+    max-height: 30vh;
+
+}
+
+.main-image {
+    background-color: rgb(39, 43, 48);
+    z-index: 1;
+
+}
+
+nav {
+    margin-inline: auto !important;
+    transform: translateY(-50%);
+    z-index: 2;
+    top: 30px;
+    box-shadow: 0 0 10px rgb(0 0 0 / 0.7);
+}
+
+.logo {
+    width: 40px;
+}
+
+.nav-link {
+    transition: 0.5s all;
+}
+
+.nav-link:hover {
+    color: #09c !important;
+}
+
+.active {
+    color: #09c !important;
+}
+
+.card {
+    background-color: #272B30;
+    cursor: pointer;
+    opacity: 0.7;
+    transition: 0.5s all;
+
+
+}
+
+.card .card-btn button {
+    color: white;
+    background-color: #32383E;
+    padding: 4px;
+    border-radius: 10px;
+    border: unset;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.description p {
+    color: #939598;
+}
+
+.free-btn {
+    padding: 2px 5px;
+    background-color: #3A497B;
+    color: white;
+    border-radius: 5px;
+    border: unset;
+    transition: 0.5s all;
+}
+
+.card:hover {
+    transform: scale(1.08);
+    opacity: 1;
+}
+
+.card:hover .free-btn {
+    background-color: #0D6EFD;
+}
+
+.span-btn {
+    background-color: #0DCAF0;
+    color: #000 !important;
+  border-radius: 5px;
+  padding: 1px 4px;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+.show-btn{
+    color:white;
+    border:1px solid #ffc107;
+    background-color: transparent;
+    padding: 7px 14px;
+    border-radius: 10px;
+}
+
+
